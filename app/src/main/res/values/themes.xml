@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema mínimo para Compose -->
+    <style name="Theme.Labo06" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- No usamos forceDarkAllowed porque requiere API 29 -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+
+</resources>
